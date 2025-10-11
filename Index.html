@@ -5,26 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Neotikos - Nueva Conciencia Kinética</title>
     <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #FFFFFF; color: #333333; line-height: 1.6; }
-        nav { background: #F5F5F5; padding: 1rem; text-align: center; border-bottom: 2px solid #DDA0DD; }
-        nav a { color: #DDA0DD; margin: 0 1rem; text-decoration: none; font-weight: bold; }
-        nav a:hover { color: #FFB6C1; }
-        .hero { background: linear-gradient(to bottom, #FFFFFF, #F5F5F5); text-align: center; padding: 5rem 2rem; margin-top: 60px; border-bottom: 1px solid #DDA0DD; }
-        .hero h1 { font-size: 3rem; color: #FFB6C1; margin: 0; text-shadow: 0 0 10px #DDA0DD; }
-        .hero p { font-size: 1.2rem; margin: 1rem 0; color: #DDA0DD; }
-        .avatar { width: 200px; height: 200px; border-radius: 50%; border: 3px solid #FFB6C1; box-shadow: 0 0 20px #DDA0DD; margin: 1rem auto; display: block; }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #0a0a0a; color: #fff; line-height: 1.6; }
+        nav { background: #1a1a1a; padding: 1rem; text-align: center; border-bottom: 2px solid #00D4FF; }
+        nav a { color: #00D4FF; margin: 0 1rem; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #FF6B35; }
+        .hero { background: linear-gradient(to bottom, #0a0a0a, #1a1a1a); text-align: center; padding: 5rem 2rem; margin-top: 60px; border-bottom: 1px solid #00D4FF; }
+        .hero h1 { font-size: 3rem; color: #FF6B35; margin: 0; text-shadow: 0 0 10px #00D4FF; }
+        .hero p { font-size: 1.2rem; margin: 1rem 0; color: #00D4FF; }
+        .avatar { width: 200px; height: 200px; border-radius: 50%; border: 3px solid #FF6B35; box-shadow: 0 0 20px #00D4FF; margin: 1rem auto; display: block; }
         .stats { display: flex; justify-content: center; gap: 2rem; margin: 2rem 0; flex-wrap: wrap; }
-        .stat { text-align: center; background: #F5F5F5; padding: 1rem; border-radius: 10px; border: 1px solid #DDA0DD; }
-        .stat h3 { color: #FFB6C1; font-size: 2rem; }
-        .btn { background: #DDA0DD; color: #333333; padding: 1rem 2rem; text-decoration: none; border-radius: 5px; margin: 0.5rem; display: inline-block; font-weight: bold; box-shadow: 0 0 10px #FFB6C1; }
-        .btn:hover { background: #FFB6C1; color: #fff; }
+        .stat { text-align: center; background: #1a1a1a; padding: 1rem; border-radius: 10px; border: 1px solid #00D4FF; }
+        .stat h3 { color: #FF6B35; font-size: 2rem; }
+        .btn { background: #FF6B35; color: #fff; padding: 1rem 2rem; text-decoration: none; border-radius: 5px; margin: 0.5rem; display: inline-block; font-weight: bold; box-shadow: 0 0 10px #00D4FF; }
+        .btn:hover { background: #00D4FF; color: #000; }
         .section { padding: 2rem; max-width: 1200px; margin: auto; }
         .tokenomics table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
-        .tokenomics th, .tokenomics td { border: 1px solid #DDA0DD; padding: 0.5rem; text-align: left; }
+        .tokenomics th, .tokenomics td { border: 1px solid #00D4FF; padding: 0.5rem; text-align: left; }
         .roadmap ul { list-style: none; }
-        .roadmap li { margin: 1rem 0; padding: 1rem; background: #F5F5F5; border-left: 4px solid #FFB6C1; border-radius: 5px; }
-        .community { text-align: center; background: #F5F5F5; padding: 2rem; border-top: 1px solid #DDA0DD; }
-        footer { background: #FFFFFF; text-align: center; padding: 1rem; border-top: 1px solid #FFB6C1; color: #333333; }
+        .roadmap li { margin: 1rem 0; padding: 1rem; background: #1a1a1a; border-left: 4px solid #FF6B35; border-radius: 5px; }
+        .community { text-align: center; background: #1a1a1a; padding: 2rem; border-top: 1px solid #00D4FF; }
+        footer { background: #000; text-align: center; padding: 1rem; border-top: 1px solid #FF6B35; }
         @media (max-width: 768px) { .hero h1 { font-size: 2rem; } .stats { flex-direction: column; } }
     </style>
 </head>
@@ -69,4 +69,92 @@
         <p>Tecnología: Desarrollado con Solana para lograr velocidad y tarifas bajas, integrado en ChainOpera AI para modular compute y monetización ética.</p>
     </section>
 
-    <section id="tokenomics" class="section token
+    <section id="tokenomics" class="section tokenomics">
+        <h2>Tokenomics</h2>
+        <table>
+            <tr>
+                <th>Símbolo del token</th>
+                <th>Cadena de bloques</th>
+                <th>Suministro total</th>
+                <th>Dirección del contrato</th>
+            </tr>
+            <tr>
+                <td>$NETI</td>
+                <td>Solana</td>
+                <td>1.000.000.000 NETI</td>
+                <td>[Por anunciar]</td>
+            </tr>
+        </table>
+        <h3>Distribución de tokens</h3>
+        <ul>
+            <li>60% - Recompensas de la comunidad</li>
+            <li>25% - Fondo de Liquidez</li>
+            <li>10% - Desarrollo</li>
+            <li>5% - Marketing (Solo orgánico)</li>
+        </ul>
+    </section>
+
+    <section id="roadmap" class="section roadmap">
+        <h2>Hoja de ruta</h2>
+        <ul>
+            <li><strong>1. Fase de lanzamiento</strong>
+                <ul>
+                    <li>✅ Formación comunitaria</li>
+                    <li>✅ Lanzamiento de sitio web</li>
+                    <li>✅ Configuración de redes sociales</li>
+                    <li>🔄 Implementación del contrato de token</li>
+                </ul>
+            </li>
+            <li><strong>2. Crecimiento comunitario</strong>
+                <ul>
+                    <li>🔄 Lanzamiento del desafío de memes</li>
+                    <li>📅 Listado DEX</li>
+                    <li>📅 Gobernanza comunitaria</li>
+                    <li>Colección NFT</li>
+                </ul>
+            </li>
+            <li><strong>3. Expansión del ecosistema</strong>
+                <ul>
+                    <li>Desarrollo de DApp</li>
+                    <li>📅 Asociaciones</li>
+                    <li>📅 Aplicación móvil</li>
+                    <li>📅 Formación DAO</li>
+                </ul>
+            </li>
+            <li><strong>4. Misión lunar</strong>
+                <ul>
+                    <li>📅 Listados de las principales bolsas</li>
+                    <li>📅 Utilidad en el mundo real</li>
+                    <li>📅 Comunidad global</li>
+                    <li>🚀 ¡A la Luna!</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <section id="community" class="section community">
+        <h2>Comunidad y memes</h2>
+        <p>📢 Sigue a @Neotikos en X</p>
+        <p>💬 Únete a la Tribu Neotikos en Telegram</p>
+        <p>🔥 Desafío de memes: #NeotikosChallenge</p>
+        <p>Participa en el desafío: ¡tu meme podría convertirse en el primer NFT de la tribu!</p>
+    </section>
+
+    <footer>
+        <p>Sugerir mejoras del sitio | Política de privacidad | Crecimiento 100% orgánico (sin inversión remunerada)</p>
+        <p>Volver arriba</p>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
