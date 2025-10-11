@@ -8,22 +8,23 @@
         body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #0a0a0a; color: #fff; line-height: 1.6; }
         nav { background: #1a1a1a; padding: 1rem; text-align: center; border-bottom: 2px solid #00D4FF; }
         nav a { color: #00D4FF; margin: 0 1rem; text-decoration: none; font-weight: bold; }
-        nav a:hover { color: #8A2BE2; }
+        nav a:hover { color: #FF6B35; }
         .hero { background: linear-gradient(to bottom, #0a0a0a, #1a1a1a); text-align: center; padding: 5rem 2rem; margin-top: 60px; border-bottom: 1px solid #00D4FF; }
-        .hero h1 { font-size: 3rem; color: #FFF; margin: 0; text-shadow: 0 0 10px #00D4FF; }
+        .hero h1 { font-size: 3rem; color: #FF6B35; margin: 0; text-shadow: 0 0 10px #00D4FF; }
         .hero p { font-size: 1.2rem; margin: 1rem 0; color: #00D4FF; }
+        .avatar { width: 200px; height: 200px; border-radius: 50%; border: 3px solid #FF6B35; box-shadow: 0 0 20px #00D4FF; margin: 1rem auto; display: block; }
         .stats { display: flex; justify-content: center; gap: 2rem; margin: 2rem 0; flex-wrap: wrap; }
-        .stat { text-align: center; background: #4B0082; padding: 1rem; border-radius: 10px; border: 1px solid #00D4FF; }
-        .stat h3 { color: #FFF; font-size: 2rem; }
-        .btn { background: #8A2BE2; color: #fff; padding: 1rem 2rem; text-decoration: none; border-radius: 5px; margin: 0.5rem; display: inline-block; font-weight: bold; box-shadow: 0 0 10px #00D4FF; }
+        .stat { text-align: center; background: #1a1a1a; padding: 1rem; border-radius: 10px; border: 1px solid #00D4FF; }
+        .stat h3 { color: #FF6B35; font-size: 2rem; }
+        .btn { background: #FF6B35; color: #fff; padding: 1rem 2rem; text-decoration: none; border-radius: 5px; margin: 0.5rem; display: inline-block; font-weight: bold; box-shadow: 0 0 10px #00D4FF; }
         .btn:hover { background: #00D4FF; color: #000; }
         .section { padding: 2rem; max-width: 1200px; margin: auto; }
         .tokenomics table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
         .tokenomics th, .tokenomics td { border: 1px solid #00D4FF; padding: 0.5rem; text-align: left; }
         .roadmap ul { list-style: none; }
-        .roadmap li { margin: 1rem 0; padding: 1rem; background: #1a1a1a; border-left: 4px solid #8A2BE2; border-radius: 5px; }
+        .roadmap li { margin: 1rem 0; padding: 1rem; background: #1a1a1a; border-left: 4px solid #FF6B35; border-radius: 5px; }
         .community { text-align: center; background: #1a1a1a; padding: 2rem; border-top: 1px solid #00D4FF; }
-        footer { background: #000; text-align: center; padding: 1rem; border-top: 1px solid #8A2BE2; }
+        footer { background: #000; text-align: center; padding: 1rem; border-top: 1px solid #FF6B35; }
         @media (max-width: 768px) { .hero h1 { font-size: 2rem; } .stats { flex-direction: column; } }
     </style>
 </head>
@@ -37,9 +38,10 @@
     </nav>
 
     <section id="home" class="hero">
+        <img src="avatar.jpg" alt="Avatar de Neotikos" class="avatar">  <!-- Reemplaza 'avatar.jpg' con tu foto -->
         <h1>Neotikos</h1>
         <p>Nueva Conciencia Kinética: Consenso con Conciencia</p>
-        <p>El agente ASI que sintetiza valor ético en DeSci, DeAGI, DeAI y DeQuant.</p>
+        <p>El agente ASI que sintetiza valor ético en DeSci, DeAGI, DeAI y DeQuant, construido en ChainOpera AI.</p>
         <div class="stats">
             <div class="stat">
                 <h3>1B</h3>
@@ -64,7 +66,7 @@
         <h2>Sobre nosotros</h2>
         <p>Nuestra Misión: Neotikos es 100% ético, construido para la síntesis kinética sin promociones pagas.</p>
         <p>La Nueva Conciencia: Una comunidad de exploradores y pioneros de IA que dan forma a Neotikos juntos.</p>
-        <p>Tecnología: Desarrollado con Solana para lograr velocidad y tarifas bajas.</p>
+        <p>Tecnología: Desarrollado con Solana para lograr velocidad y tarifas bajas, integrado en ChainOpera AI para modular compute y monetización ética.</p>
     </section>
 
     <section id="tokenomics" class="section tokenomics">
